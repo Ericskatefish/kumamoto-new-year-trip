@@ -6,7 +6,7 @@ import { DayTimeline } from './components/DayTimeline';
 import { OverviewSection } from './components/OverviewSection';
 import { RemindersSection } from './components/RemindersSection';
 
-const HERO_IMAGE_URL = '/src/assets/images/kumamoto_winter_hero_1797059323565.jpg';
+const HERO_IMAGE_URL = 'src/assets/images/kumamoto_winter_hero_1797059323565.jpg';
 
 export default function App() {
   const [activeDayId, setActiveDayId] = useState<string>(DAYS[0].id);
