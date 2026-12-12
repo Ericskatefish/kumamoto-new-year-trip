@@ -1,0 +1,6 @@
+{
+  "name": "熊本跨年行程",
+  "description": "手機優先的熊本跨年五日互動行程網頁，包含每日時間軸、Google Maps 日文地點連結、住宿與交通總覽及重要提醒事項。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
